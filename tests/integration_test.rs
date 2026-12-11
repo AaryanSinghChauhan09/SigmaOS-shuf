@@ -1,5 +1,5 @@
 use pretty_assertions::assert_eq;
-use sigmaos_shuf::{head_shuffled, shuffle, shuffled_lines};
+use sigmaos_shuf::{head_shuffled, shuffled_lines};
 
 #[test]
 fn shuffles_all_elements() {
