@@ -1,0 +1,25 @@
+# AGENTS.md — SigmaOS-shuf
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single `main` branch; tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+- Fidelity target: byte-identical observable behaviour vs the reference
+  tool where applicable.
+
+## Component notes
+
+- shuf(1)-compatible random line/file shuffler
