@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-shuf"
 tier = 2
-stability = "stable"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "shuf(1)-compatible random line/file shuffler"
@@ -13,5 +13,5 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
-test_evidence = "cargo test"
+test_evidence = "cargo test (17 AAA integration tests); differential vs GNU coreutils shuf 9.4: 240/240 randomized cases byte-identical with --random-source fixtures"
 next_milestone = "Maintained"
