@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - shuf(1)-compatible random line/file shuffler
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-shuf-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
