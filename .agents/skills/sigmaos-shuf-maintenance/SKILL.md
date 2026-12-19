@@ -1,6 +1,6 @@
 ---
 name: sigmaos-shuf-maintenance
-description: Maintain SigmaOS-shuf (system): shuf(1)-compatible random line/file shuffler
+description: "Maintain SigmaOS-shuf (system): shuf(1)-compatible random line/file shuffler"
 ---
 
 # SigmaOS-shuf Maintenance & Parity Skill
