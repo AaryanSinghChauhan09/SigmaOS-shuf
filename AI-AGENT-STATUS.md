@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-shuf
 - **Description:** shuf(1)-compatible random line/file shuffler
-- **Implementation:** Rust crate — 3 source file(s), ~1993 LOC
+- **Implementation:** Rust — 4 source file(s), ~2238 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
