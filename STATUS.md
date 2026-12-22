@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  shuf
+- Provides:  `shuf`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
